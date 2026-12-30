@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FlashTalk AAC</string>
+
+    <!-- Main screen -->
+    <string name="add_category_content_description">Add category</string>
+    <string name="new_category">New Category</string>
+    <string name="category_name_hint">Category name</string>
+    <string name="category_icon_hint">Icon (emoji, optional)</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Category screen -->
+    <string name="add_card_content_description">Add card</string>
+    <string name="action_edit_category">Edit category</string>
+    <string name="action_export_category">Export category</string>
+    <string name="edit_mode_off_hint">Turn on Edit mode in Settings first</string>
+    <string name="edit_mode_banner">Edit mode is on — long-press a card or category to edit or delete it</string>
+    <string name="repeat_content_description">Repeat</string>
+
+    <!-- Sentence strip mode -->
+    <string name="strip_bar_empty_hint">Tap cards to build a sentence…</string>
+    <string name="speak_strip_content_description">Speak the built sentence</string>
+    <string name="clear_strip_content_description">Clear the sentence strip</string>
+
+    <!-- Edit/delete dialogs -->
+    <string name="edit_category_title">Edit category</string>
+    <string name="delete">Delete</string>
+    <string name="delete_category_title">Delete category?</string>
+    <string name="delete_category_message">This removes "%1$s" and all %2$d card(s) in it. This can\'t be undone.</string>
+    <string name="edit_card_title">Edit card</string>
+    <string name="change_image">Change image</string>
+    <string name="delete_card_title">Delete card?</string>
+    <string name="delete_card_message">This removes "%1$s". This can\'t be undone.</string>
+
+    <!-- Custom card screen -->
+    <string name="custom_card_title">New Card</string>
+    <string name="select_image">Select Image</string>
+    <string name="card_text_hint">What should this card say?</string>
+    <string name="card_text_required">Enter what this card should say</string>
+    <string name="select_image_first">Choose a photo first</string>
+    <string name="image_select_failed">Couldn\'t load that image — try another</string>
+    <string name="save_card_content_description">Save card</string>
+
+    <!-- Settings screen -->
+    <string name="action_settings">Settings</string>
+    <string name="settings_speech_rate">Speech rate</string>
+    <string name="settings_pitch">Voice pitch</string>
+    <string name="settings_dark_mode">Dark mode</string>
+    <string name="settings_large_text">Large text</string>
+    <string name="settings_edit_mode">Edit mode</string>
+    <string name="settings_edit_mode_explainer">Turn this on to edit or delete cards and categories by long-press. Off by default, so nothing changes by accident.</string>
+    <string name="settings_sentence_strip_mode">Sentence strip mode</string>
+    <string name="settings_sentence_strip_mode_explainer">Turn this on to build a short sentence from several cards before speaking it, instead of speaking each card immediately. Off by default — most users want the immediate tap-to-speak behaviour.</string>
+    <string name="settings_mascot_mode">Mascot mode</string>
+    <string name="settings_mascot_mode_explainer">Turn this on to show mascot character artwork on cards that have it, instead of a plain icon. Off by default — right now this won\'t change how any card looks, since no cards have mascot artwork set up yet.</string>
+    <string name="settings_mascot_character_explainer">If more than one mascot character exists, type its name here to use that one\'s artwork. Leave blank to use whichever artwork isn\'t tied to a specific character.</string>
+    <string name="settings_mascot_character_hint">Character name (optional)</string>
+    <string name="settings_mascot_season_explainer">If seasonal artwork exists (e.g. a Halloween or winter version), type its name here. Leave blank for no seasonal variant.</string>
+    <string name="settings_mascot_season_hint">Season name (optional)</string>
+
+    <!-- Settings lock -->
+    <string name="settings_lock_title">Quick check</string>
+    <string name="settings_lock_message">What\'s %1$d + %2$d?</string>
+    <string name="settings_lock_wrong">Not quite — try again</string>
+    <string name="continue_action">Continue</string>
+
+    <!-- Profiles -->
+    <string name="action_profiles">Profiles</string>
+    <string name="new_profile">New Profile</string>
+    <string name="profile_name_hint">Profile name</string>
+    <string name="edit_profile_title">Edit profile</string>
+    <string name="delete_profile_title">Delete profile?</string>
+    <string name="delete_profile_message">This removes "%1$s" and any custom categories of its own (%2$d) — shared vocabulary is never affected. This can\'t be undone.</string>
+    <string name="last_profile_title">Can\'t delete the last profile</string>
+    <string name="last_profile_message">At least one profile has to exist. Add another profile before removing this one.</string>
+    <string name="current_profile_content_description">Current profile</string>
+    <string name="add_profile_content_description">Add profile</string>
+    <string name="ok">OK</string>
+
+    <!-- Import screen -->
+    <string name="action_import">Import Set</string>
+    <string name="import_title">Import a card set</string>
+    <string name="import_explainer">Import a whole set of cards at once: a ZIP with photos and a manifest, or a JSON file for text-only cards. See example_imports/README.md for the format.</string>
+    <string name="import_zip">Import ZIP File</string>
+    <string name="import_json">Import JSON File</string>
+    <string name="importing">Importing…</string>
+    <string name="import_success">Imported %1$d card(s) into "%2$s"</string>
+
+    <!-- Export -->
+    <string name="exporting">Exporting…</string>
+    <string name="export_success">Exported "%1$s" (%2$d card(s))</string>
+    <string name="export_failed">Export failed: %1$s</string>
+
+    <!-- Home-screen widget -->
+    <string name="widget_label">FlashTalk Needs</string>
+    <string name="widget_config_title">Choose a category for this widget</string>
+    <string name="widget_not_configured">Not set up</string>
+    <string name="widget_not_configured_hint">Tap to choose a category</string>
+    <string name="widget_no_cards">No cards in this category yet</string>
+
+    <!-- Display preferences: pure text mode + font choice, set during
+         onboarding and changeable later in Settings -->
+    <string name="settings_pure_text_mode">Pure text mode</string>
+    <string name="settings_pure_text_mode_explainer">Turn this on to show only words on cards — no emoji, no photos, no mascot artwork. Off by default.</string>
+    <string name="settings_font_style">Font</string>
+    <string name="font_style_default">Default</string>
+    <string name="font_style_dyslexia">Dyslexia-friendly (OpenDyslexic)</string>
+    <string name="font_style_easy_read">Easy Read (Atkinson Hyperlegible)</string>
+
+    <!-- Onboarding (first launch only) -->
+    <string name="onboarding_title">Before you start</string>
+    <string name="onboarding_intro">Two quick choices — both changeable later in Settings, any time.</string>
+    <string name="onboarding_pure_text_heading">How should cards look?</string>
+    <string name="onboarding_pure_text_body">By default, cards show a small picture or emoji alongside the word. Turn Pure text mode on to show words only.</string>
+    <string name="onboarding_font_heading">Which font reads easiest?</string>
+    <string name="onboarding_font_body">Tap an option below to preview it.</string>
+    <string name="onboarding_get_started">Get Started</string>
+</resources>
